@@ -1,6 +1,3 @@
-# About
-This section describes generic concepts of IRIS framework and their real-world representations.
-
 # DeviceBase
 This is entry point of your custom software and representation of the device including its commands and other properties. You shall implement a custom device class for each device. A good example could be a Bluetooth Low Energy Heartrate Band - it is a device that has custom event received whenever `HeartRate` service gets notified of new measurement.
 
